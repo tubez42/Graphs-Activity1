@@ -163,4 +163,4 @@ int main() {
 
 
 ## 3. Compare both search algorithms in the context of Big O notations.
-  Both BFS and DFS require tracking visted nodes in order to not get stuck in infinite loops. BFS explores nodes level by level while a DFS uses a stack to explore as deep as possible before backtracking. Both algorithms have a time complexity of O(V +E) because each vertex and edge is processed at most one time. BFS is good for shortest path problems in unweighted graphs where as DFS is good for exploring structure especially ones that may cycle a lot.
+  Both BFS and DFS require tracking visted nodes in order to not get stuck in infinite loops. BFS explores nodes level by level while a DFS uses a stack to explore as deep as possible before backtracking. Both algorithms have a time complexity of O(V +E) because each vertex and edge is processed at most one time. BFS is good for shortest path problems in graphs whereas DFS is good for exploring structure especially ones that may cycle a lot.
